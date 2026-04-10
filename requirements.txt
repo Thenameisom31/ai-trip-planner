@@ -1,0 +1,2 @@
+# This project is Node.js-based and does not require Python packages.
+# Kept intentionally minimal for platforms/tools that expect this file.
